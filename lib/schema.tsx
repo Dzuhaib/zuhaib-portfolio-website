@@ -24,6 +24,10 @@ export const personSchema = {
   url: SITE.url,
   image: `${SITE.url}/opengraph-image`,
   jobTitle: SITE.jobTitles,
+  hasOccupation: {
+    "@type": "Occupation",
+    name: "Full Stack Developer - AI Engineer",
+  },
   description: SITE.description,
   email: `mailto:${SITE.email}`,
   telephone: SITE.phone,
@@ -67,7 +71,13 @@ export const personSchema = {
   ],
   founder: { "@id": ID.organization },
   worksFor: { "@id": ID.organization },
-  sameAs: [SITE.social.github, SITE.social.linkedin, SITE.social.twitter],
+  sameAs: [
+    SITE.social.github,
+    SITE.social.linkedin,
+    SITE.social.twitter,
+    "https://www.facebook.com/share/1FdSQaEaF4/",
+    "https://www.instagram.com/zuhaibahmed.bio",
+  ],
 };
 
 export const organizationSchema = {
